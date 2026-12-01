@@ -7,6 +7,9 @@ const rajdhani = Rajdhani({ subsets: ['latin'], weight: ['400', '500', '600', '7
 export const metadata: Metadata = {
   title: 'Danilo Vicentin - Piloto de Corrida',
   description: 'Piloto de Corrida dedicado a chegar no ponto mais alto do pódio.',
+  verification: {
+    google: 'rh3qrCaiRfxScTA5N4EJJec23sOBzwKaQD7FzbQ4OiM'
+  },
   icons: {
     icon: [
       { url: '/favicons/favicon.ico' },
