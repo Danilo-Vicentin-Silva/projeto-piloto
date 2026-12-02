@@ -30,7 +30,7 @@ const copy = {
     heroTagline: "NASCIDO PARA ACELERAR",
     heroBody:
       "Da primeira curva ao próximo grid. Uma jornada de velocidade, foco e ambição sem limites.",
-    cta: "Assistir a apresentação",
+    cta: "Acessar meus vídeos",
     reel: "Conheça a jornada",
     journeyEyebrow: "01 / A jornada",
     journeyTitle: "Toda grande\nlinha de chegada\ncomeça aqui.",
@@ -66,7 +66,7 @@ const copy = {
     heroTagline: "BORN TO PUSH",
     heroBody:
       "From the first corner to the next grid. A journey of speed, focus and limitless ambition.",
-    cta: "Watch the apresentation",
+    cta: "Watch my videos",
     reel: "Know the journey",
     journeyEyebrow: "01 / The journey",
     journeyTitle: "Every great\nfinish line\nstarts here.",
@@ -213,7 +213,14 @@ export default function Home() {
           <div className="hero-bottomline">
             <p>{activeCopy.heroBody}</p>
             <div className="flex flex-wrap gap-3">
-              <MagneticButton>{activeCopy.cta}</MagneticButton>
+              <MagneticButton
+                href="https://www.youtube.com/@DRVICENTIN"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Play size={15} fill="currentColor" />
+                {activeCopy.cta}
+              </MagneticButton>
               <a href="#gallery" className="text-button">
                 <Play size={15} fill="currentColor" /> {activeCopy.reel}
               </a>

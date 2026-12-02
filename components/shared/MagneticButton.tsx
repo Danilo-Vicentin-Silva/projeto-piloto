@@ -8,9 +8,17 @@ interface MagneticButtonProps {
   children: React.ReactNode
   className?: string
   href?: string
+  target?: "_blank" | "_self" | "_parent" | "_top"
+  rel?: string
 }
 
-export function MagneticButton({ children, className = "", href = "#contact" }: MagneticButtonProps) {
+export function MagneticButton({
+  children,
+  className = "",
+  href = "#contact",
+  target,
+  rel,
+}: MagneticButtonProps) {
   const x = useMotionValue(0)
   const y = useMotionValue(0)
   const springX = useSpring(x, { stiffness: 300, damping: 20 })
@@ -19,6 +27,8 @@ export function MagneticButton({ children, className = "", href = "#contact" }: 
   return (
     <motion.a
       href={href}
+      target={target}
+      rel={rel}
       className={`magnetic-button group ${className}`}
       style={{ x: springX, y: springY }}
       onMouseMove={(event) => {

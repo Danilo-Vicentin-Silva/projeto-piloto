@@ -17,8 +17,8 @@ export const COPY = {
     heroTagline: "NASCIDO PARA ACELERAR",
     heroBody:
       "Da primeira curva ao próximo grid. Uma jornada de velocidade, foco e ambição sem limites.",
-    cta: "Conheça a jornada",
-    reel: "Assistir ao reel",
+    cta: "Acessar meus vídeos",
+    reel: "Conheça a jornada",
     journeyEyebrow: "01 / A jornada",
     journeyTitle: "Toda grande\nlinha de chegada\ncomeça aqui.",
     journeyBody:
