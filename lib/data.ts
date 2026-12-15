@@ -17,6 +17,12 @@ export const photos = [
     category: "KNO / 2026",
     className: "md:col-span-5",
   },
+  {
+    src: "/Imagens/COPA%20KNO%20ETAPA%20FINAL%202026%20ROKKIE/%40breno.fotoesporte2-3264.webp",
+    label: "COPA KNO - ETAPA FINAL",
+    category: "ROOKIE 2026 / 9º LUGAR",
+    className: "md:col-span-7",
+  },
 ] as const
 
 export const socialCards = [

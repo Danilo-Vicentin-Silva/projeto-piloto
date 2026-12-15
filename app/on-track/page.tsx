@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { MapPin, Menu, X } from 'lucide-react';
+import { Flag, Menu, X } from 'lucide-react';
 import styles from './on-track-simple.module.css';
 
 export default function OnTrackPage() {
@@ -60,37 +60,53 @@ export default function OnTrackPage() {
       <section className={styles.resultSection} aria-labelledby="result-title">
         <div className={styles.sectionHeading}>
           <p className={styles.eyebrow}>MINHA PARTICIPAÇÃO</p>
-          <h2 id="result-title">Meu resultado</h2>
+          <h2 id="result-title">Meus resultados</h2>
         </div>
 
         <article className={styles.statusCard}>
           <div className={styles.statusBadge}>
             <span className={styles.statusDot}></span>
-            <span>EM BREVE</span>
+            <span>RESULTADO FINAL</span>
           </div>
-          <h3 className={styles.statusTitle}>PRÓXIMA TEMPORADA</h3>
+          <h3 className={styles.statusTitle}>9º LUGAR · ROOKIE 2026</h3>
           <p className={styles.statusDescription}>
-            Campeonato anterior concluído. Preparando para o próximo desafio nas pistas.
+            Última etapa disputada: Copa KNO, etapa final da categoria Rookie 2026.
           </p>
           <div className={styles.statusProgress}>
             <div className={styles.progressBar}>
-              <div className={styles.progressFill}></div>
+              <div className={styles.progressFill} style={{ width: '100%' }}></div>
             </div>
-            <span className={styles.progressText}>Preparação em andamento</span>
+            <span className={styles.progressText}>Etapa concluída</span>
           </div>
         </article>
 
         <article className={styles.resultCard}>
           <div className={styles.resultChampionship}>
             <span>CAMPEONATO</span>
-            <h3>CKB</h3>
+            <h3>COPA KNO</h3>
           </div>
           <div className={styles.resultVenue}>
-            <span>LOCAL</span>
-            <p><MapPin size={17} aria-hidden="true" /> Kartódromo de Nova Odessa</p>
+            <span>ETAPA</span>
+            <p><Flag size={17} aria-hidden="true" /> Final · Rookie 2026</p>
           </div>
           <div className={styles.resultPosition}>
             <span>CLASSIFICAÇÃO</span>
+            <strong>9º</strong>
+            <small>lugar</small>
+          </div>
+        </article>
+
+        <article className={styles.resultCard}>
+          <div className={styles.resultChampionship}>
+            <span>CAMPEONATO</span>
+            <h3>CBK 2026</h3>
+          </div>
+          <div className={styles.resultVenue}>
+            <span>CATEGORIA</span>
+            <p><Flag size={17} aria-hidden="true" /> Light · Classificação final</p>
+          </div>
+          <div className={styles.resultPosition}>
+            <span>POSIÇÃO FINAL</span>
             <strong>12º</strong>
             <small>lugar</small>
           </div>
